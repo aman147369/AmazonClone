@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #ece9ee ;">
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="border: 0.5px solid black;">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+          <div class="collapse navbar-collapse" id="navbarText">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" style="margin-right: 40px; margin-left: -25px;">About Us</a>
+                  </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-right: 40px;">Privacy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="faq.html" style="margin-right: 40px;" target="_blank">FAQ</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-right: 40px;">Career</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="wishlist.html" style="margin-left: 280px;"  target="_blank">My Wishlist</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="track.html" style="margin-left: 40px;" target="_blank">Track Your Order</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-left: 10px;"><i class="fa-brands fa-facebook"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-left: 10px;"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-left: 10px;"><i class="fa-brands fa-square-twitter"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-left: 10px;"><i class="fa-brands fa-linkedin-in"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" style="margin-left: 10px; margin-right: -60px;"><i class="fa-brands fa-youtube"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="position: sticky; top: 0px;">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="logo.jpg" alt="Bootstrap" width="60" height="60">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html" style="margin-right: 9px; margin-left: 200px;" target="_blank">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" style="margin-right: 9px;">Men</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" style="margin-right: 9px;">Women</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" style="margin-right: 9px;">Baby Collection</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" style="margin-right: 9px;">Contact</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search for Products" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            <a href="cart.html" style="margin-left: 20px; font-size: 1.5rem; color: gray;" target="_blank"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="login.html" style="margin-left: 20px; font-size: 1.5rem; color: gray;" target="_blank"><i class="fa-solid fa-user"></i></a>
+          </div>
+        </div>
+    </nav>
+      
+      
+    <div class="row">
+        <div class="col-12 text-center bg-dark">
+            <p style="color: white; margin-top: 10px">Sale Up To 50% Biggest Discounts. Hurry! Limited Period Offer <span><a href="#" style="text-decoration: underline; color: orange; font-weight: 700;">Shop Now</a></span></p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="carousel1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="carousel2.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="carousel3.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+
+        </div>
+
+    </div>
+
+    <section class="content1">
+        <div class="container">
+            <div class="row mt-4">
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="box bg-light">
+                        <h5 style="font-weight: 700; margin-bottom: 20px;">Appliances for your <br>home | Up to 55% off</h5>
+                        <div class="row">
+                            <div class="col-5">
+                                <img src="appliance1.png" alt="Air conditioners" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Air conditioners</a></p>
+                            </div>
+                            <div class="col-5">
+                                <img src="appliance2.png" alt="Refrigerator" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Refrigerators</a></p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-5">
+                                <img src="appliance3.png" alt="Microwave" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Microwave</a></p>
+                            </div>
+                            <div class="col-5">
+                                <img src="appliance4.png" alt="Washing Machines" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Washing Machines</a></p>
+                            </div>
+                        </div>
+                        <a href="#" style="text-decoration: none; color: black;">See more</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="box bg-light">
+                        <h5 style="font-weight: 700; margin-bottom: 20px;">Starting &#8377;149 |<br>Headphones</h5>
+                        <div class="row">
+                            <div class="col-5">
+                                <img src="audio1.png" alt="boat" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;249 | boAt</a></p>
+                            </div>
+                            <div class="col-5">
+                                <img src="audio2.png" alt="boult" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;349 | boult</a></p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-5">
+                                <img src="audio3.png" alt="noise" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;649 | Noise</a></p>
+                            </div>
+                            <div class="col-5">
+                                <img src="audio4.png" alt="zebronics" class="img-fluid">
+                                <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;149 | Zebronics</a></p>
+                            </div>
+                        </div>
+                        <a href="#" style="text-decoration: none; color: black;">See all offers</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                  <div class="box bg-light">
+                    <h5 style="font-weight: 700; margin-bottom: 20px;">Under &#8377;499 | Deals on<br>home improvement...</h5>
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="home1.png" alt="cleaner" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Under &#8377;199 | Cleaners</a></p>
+                        </div>
+                        <div class="col-5">
+                            <img src="home2.png" alt="shower" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Under &#8377;399 | <br>Bathroom </a></p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="home3.png" alt="tools" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Under &#8377;499 | Home tools</a></p>
+                        </div>
+                        <div class="col-5">
+                            <img src="home4.png" alt="cloth" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Under &#8377;299 | <br>Wallpapers</a></p>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none; color: black;">Explore All</a>
+                  </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                  <div class="box bg-light">
+                    <h5 style="font-weight: 700; margin-bottom: 20px;">Starting &#8377;199 | Local<br>Brands & more</h5>
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="bedsheet.png" alt="bedsheet" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;199 | Bedsheets</a></p>
+                        </div>
+                        <div class="col-5">
+                            <img src="curtain.png" alt="curtain" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;199 | Curtains </a></p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="iron.png" alt="iron" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Starting &#8377;599 | Iron board</a></p>
+                        </div>
+                        <div class="col-5">
+                            <img src="decor.png" alt="decor" class="img-fluid">
+                            <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Upto 60% off | Home decor</a></p>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none; color: black;">See more</a>
+                  </div>
+
+                </div>
+                
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="content2">
+      <div class="container">
+        <div class="row mt-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Automotive essential | <br> Up to 60% off</h5>
+              <div class="row">
+                  <div class="col-5">
+                      <img src="auto1.png" alt="cleaning accessories" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Cleaning accessories</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="auto2.png" alt="tyre" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Tyre & rim care</a></p>
+                  </div>
+              </div>
+
+              <div class="row">
+                  <div class="col-5">
+                      <img src="auto3.png" alt="helmet" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Helmets</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="auto4.png" alt="vacuum cleaner" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Vacuum Cleaner</a></p>
+                  </div>
+              </div>
+              <a href="#" style="text-decoration: none; color: black;">See more</a>
+            </div>
+
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Up to 60% off | Styles<br>for womed</h5>
+              <div class="row">
+                  <div class="col-5">
+                      <img src="women1.png" alt="women clothing" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Women's Clothing</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="women2.png" alt="footware" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Footware+<br>Handbags</a></p>
+                  </div>
+              </div>
+
+              <div class="row">
+                  <div class="col-5">
+                      <img src="women3.png" alt="watches" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Watches</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="women4.png" alt="jewellery" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Fashion jewellery</a></p>
+                  </div>
+              </div>
+              <a href="#" style="text-decoration: none; color: black;">See more</a>
+            </div>
+
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Revamp your home in <br>style</h5>
+              <div class="row">
+                  <div class="col-5">
+                      <img src="photo1.png" alt="cushion" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Cushion covers</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="photo2.png" alt="figures" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Figurines, vases & more</a></p>
+                  </div>
+              </div>
+
+              <div class="row">
+                  <div class="col-5">
+                      <img src="photo3.png" alt="home storage" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Home Storage</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="photo4.png" alt="lighting solution" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Lighting solutions</a></p>
+                  </div>
+              </div>
+              <a href="#" style="text-decoration: none; color: black;">Explore all</a>
+            </div>
+
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Under &#8377;499 | Pocket-<br>friendly fashion</h5>
+              <div class="row">
+                  <div class="col-5">
+                      <img src="fashion1.png" alt="cushion" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Clothing<br>options</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="fashion2.png" alt="backpacks" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Backpacks<br>options</a></p>
+                  </div>
+              </div>
+
+              <div class="row">
+                  <div class="col-5">
+                      <img src="fashion3.png" alt="footware" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">Comfortable<br>Footware</a></p>
+                  </div>
+                  <div class="col-5">
+                      <img src="fashion4.png" alt="fashion" class="img-fluid">
+                      <p style="font-size: 0.8rem;"><a href="#" style="text-decoration: none; color: black;">View all</a></p>
+                  </div>
+              </div>
+              <a href="#" style="text-decoration: none; color: black;">See all offers</a>
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="content3">
+      <div class="container">
+        <div class="row mt-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Home decor products<br>for Small business</h5>
+              <img src="decorate.png" alt="decorate" class="img-fluid">
+              <p style="font-size: 0.8rem; margin-left: -15px;"><a href="#" style="text-decoration: none; color: black;">GMART INDIA Wall/Light/Wall Lamp to<br>Decor Home/Living Room/Bedroom/Off...</a></p>
+              <p style="margin-top: -15px; margin-left: -15px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 25px;">450</span><sup style="font-weight: 400;">00</sup><span style="margin-left: 19px; color: grey;">M.R.P: &#8377;<strike>999.00</strike></span></p>
+              <div class="row">
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px; margin-right: 1px; margin-left: -19px;">
+                  <img src="decorate.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px; margin-right: 1px;">
+                  <img src="decoration2.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px;margin-right: 1px">
+                  <img src="decoration3.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px;">
+                  <img src="decoration4.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light p-4">
+              <h5 style="font-weight: 700; margin-bottom: 20px; margin-top: 9px;">Up to 60% off | Car,bike<br>parts & accessories</h5>
+              <img src="carBikeParts.png" alt="parts" class="img-fluid" style="margin-bottom: 40px; margin-top: 20px;">
+              <a href="#" style="text-decoration: none; color: black;">See more</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light p-4">
+              <h5 style="font-weight: 700; margin-bottom: 20px;">Top Kitchen products<br>for Small business</h5>
+              <img src="Kitchen1.png" alt="decorate" class="img-fluid">
+              <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px;"><a href="#" style="text-decoration: none; color: black;">ECO METRIX Kitchen Utensil Dish Drying Mat | Quick Dry Water Absorbent mat</a></p>
+              <p style="margin-top: -15px; margin-left: -7px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 25px;">159</span><sup style="font-weight: 400;">00</sup><span style="margin-left: 19px; color: grey;">M.R.P: &#8377;<strike>999.00</strike></span></p>
+              <div class="row">
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px; margin-right: 1px; margin-left: -3px;">
+                  <img src="Kitchen1.png" alt="kitchen" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px; margin-right: 1px;">
+                  <img src="kitchen2.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px;margin-right: 1px">
+                  <img src="kitchen3.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+                <div class="col-3" style="border: 3px solid grey; padding: 5px; border-radius: 10px;">
+                  <img src="kitchen4.png" alt="decorate" class="img-fluid" style="border-radius: 10px; ">
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="box bg-light p-4">
+              <h5 style="font-weight: 700; margin-bottom: 20px; margin-top: 9px;">Under &#8377;799 | Combo<br>packs from Amazon...</h5>
+              <img src="sports.png" alt="sports" class="img-fluid" style="margin-bottom: 65px; margin-top: 20px;">
+              <a href="#" style="text-decoration: none; color: black;">See all offers</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="content4">
+      <div class="container">
+        <div class="row mt-5">
+          <hr>
+          <h5 style="font-weight: 700; margin-bottom: 20px; margin-top: 20px;">Inspired by your browsing history</h5>
+          <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+
+                <div class="row">
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent1.png" class="card-img-top img-fluid" alt="air fryer" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Cookwell Air Fryer - 5L With See Through Window - 1400W (Grey & Black)</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><sup style="color: blue;">315</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">3,499.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 11</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent2.png" class="card-img-top img-fluid" alt="colors" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Pidilite Fevicryl Water Based Glass Colors 10 Assorted (115ml)</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">2,337</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">104.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 12</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent3.png" class="card-img-top img-fluid" alt="colors" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Xacton Air Fryer Liners | Round Silicon Basket Baking Tray | Pot with Ear Handles | Nonstick Reusable heat Restis..</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">200</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">269.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 12</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent4.png" class="card-img-top img-fluid" alt="colors" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Babique Dog Sitting Plush Soft Toy Cute Kids Animal Home Decor Boys/Girls White (25cm)</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">1233</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">170.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 12</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="row">
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent5.png" class="card-img-top img-fluid" alt="colors" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Luxor Single Subject Notebook | 70 gsm Paper | Single Ruled | Pages - 160 | Count - 1 | 10.8...</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">220</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">108.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 12</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent6.png" class="card-img-top img-fluid" alt="colors" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Spizen EZ Fit Tempered Glass Screen Protector Gaurd For Samsung</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">992</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">1899.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 14</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="auto3.png" class="card-img-top img-fluid" alt="helmet" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">Vega Cliff ISI Certified Lightweight Full Face Gloss Finish Helmet for Men and Women with Clear Visor (Black)</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">35,418</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">749.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 15</span></p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-3">
+                    <div class="card">
+                      <img src="recent7.png" class="card-img-top img-fluid" alt="disposable plate" style="padding: 30px;">
+                      <div class="card-body">
+                        <p style="font-size: 0.8rem; margin-left: -7px; margin-right: -15px; margin-top: -35px;" class="card-title"><a href="#" style="text-decoration: none;">vailnd Air Fryer Disposable Standard Paper Liners: 100Pcs Oil Proof Parchment Sheet...</a></p>
+                        <p class="card-text" style="color: goldenrod;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><sup style="color: blue;">3,950</sup></p>
+                        <p style="margin-top: -15px; margin-left: 1px;"><sup style="font-weight: 400;">&#8377;</sup><span style="font-weight: 600; font-size: 20px;">289.00</span></p>
+                        <p style="font-size: 0.7rem; margin-top: -10px;">Get it by <span style="font-weight: bold;">Friday, April 16</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="footer">
+      <div class="container-fluid">
+        <div class="row" style="margin-top: 80px; background-color: #701E96; padding: 30px;">
+
+          <div class="col-lg-3 col-12">
+            <i class="fa-solid fa-address-card" style="font-size: 1.8rem; color: white;"></i><span style="margin-left: 8px; color: white; font-size: 1.4rem; font-weight: 600;">About</span><br>
+            <i class="fa-solid fa-location-dot" style="margin-top: 35px; color: white;"></i><span style="margin-left: 15px; color: white;">203 Fake St. Mountain View,<br><span style="margin-left: 26px;">San Francisco, California</span><br><span style="margin-left: 26px;">USA</span></span><br>
+            <i class="fa-solid fa-phone" style="margin-top: 30px; margin-left: -4px; color: white;"></i><span style="margin-left: 10px; color: white;">+2 392 3929 210</span><br>
+            <i class="fa-solid fa-envelope" style="margin-top: 30px; margin-left: -4px; color: white;"></i><span style="margin-left: 14px; color: white;">info@yourdomain.com</span><br>
+            <input type="text" placeholder="Enter email address" style="margin-top: 30px; margin-left: -5px; border: 2px solid pink;"><button style="background-color: pink; color: white; border: 2px solid pink;"><i class="fa-solid fa-paper-plane"></i></button>
+
+          </div>
+
+          <div class="col-lg-3 col-12">
+            <i class="fa-solid fa-newspaper" style="font-size: 1.8rem; color: white;"></i><span style="margin-left: 8px; color: white; font-size: 1.4rem; font-weight: 600;">Latest news</span><br>
+            <div class="row" style="margin-top: 30px;">
+              <div class="col">
+                <img src="news1.png" alt="news" class="img-fluid" style="border-radius: 7px;">
+              </div>
+              <div class="col">
+                <p style="font-size: 0.8rem; color: white;"><a href="#" style="text-decoration: none; color: white;">Even the all-powerful Pointing has no control about</a></p>
+                <p style="font-size: 0.6rem; color: white;">Apr,9,2025 Admin 19</p>
+              </div>
+            </div>
+
+            <div class="row" style="margin-top: 25px;">
+              <div class="col">
+                <img src="news2.png" alt="news" class="img-fluid" style="border-radius: 7px;">
+              </div>
+              <div class="col">
+                <p style="font-size: 0.8rem; color: white;"><a href="#" style="text-decoration: none; color: white;">Even the all-powerful Pointing has no control about</a></p>
+                <p style="font-size: 0.6rem; color: white;">Apr,9,2025 Admin 19</p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-3 col-12">
+            <i class="fa-solid fa-circle-info" style="font-size: 1.8rem; margin-bottom: 25px; color: white;"></i><span style="margin-left: 8px; color: white; font-size: 1.4rem; font-weight: 600;">Infomation</span><br>
+            <a href="#" style="text-decoration: none; color: black; margin-left: 34px; color: white;">About</a><br>
+            <a href="#" style="text-decoration: none; color: black; margin-left: 34px; color: white;">Products</a><br>
+            <a href="#" style="text-decoration: none; color: black; margin-left: 34px; color: white;">Blog</a><br>
+            <a href="#" style="text-decoration: none; color: black; margin-left: 34px; color: white;">Contact</a><br>
+            <a href="#" style="text-decoration: none; color: black; margin-left: 34px; color: white;">Help & Support</a>
+
+          </div>
+
+          <div class="col-lg-3 col-12">
+            <i class="fa-brands fa-instagram" style="font-size: 1.8rem; margin-bottom: 25px; color: white;"></i><span style="margin-left: 8px; color: white; font-size: 1.4rem; font-weight: 600;">Instagram</span><br>
+            <div class="row">
+              <div class="col">
+                <img src="decorate.png" alt="decorate" class="img-fluid">
+              </div>
+              <div class="col">
+                <img src="fashion2.png" alt="fashion" class="img-fluid" style="height: 73px;">
+              </div>
+              <div class="col">
+                <img src="Kitchen1.png" alt="kitchen" class="img-fluid">
+              </div>
+
+            </div>
+
+            <div class="row mt-3">
+              <div class="col">
+                <img src="recent1.png" alt="airfryer" class="img-fluid">
+              </div>
+              <div class="col">
+                <img src="recent4.png" alt="dog" class="img-fluid" style="height: 82px;">
+              </div>
+              <div class="col">
+                <img src="recent6.png" alt="case" class="img-fluid" style="height: 82px;">
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="row mt-3">
+            <div class="col-12 text-center">
+              <p style="color: white; font-weight: 600;">Copyright &copy; 2025 | All Rights Reserved</p>
+            </div>
+  
+          </div>
+
+        </div>
+
+        
+
+      </div>
+
+    </section>
+
+
+
+</body>
+</html>

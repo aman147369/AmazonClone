@@ -1,0 +1,46 @@
+.navbar-brand img
+{
+    border-radius: 50%;
+}
+.navbar-brand img:hover
+{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.d-flex input
+{
+    border-radius: 30px;
+    width: 250px;
+    border: 1px solid #701E96;
+}
+.d-flex button
+{
+    background-color: #701E96;
+    color: white;
+    border: none;
+    font-weight: 700;
+    border-radius: 30px;
+    margin-left: -40px;
+}
+.box
+{
+    
+    padding-left: 35px;
+    /* padding-right: -80px; */
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.box:hover
+{
+    -webkit-box-shadow: 2px 2px 17px -5px rgba(66, 68, 90, 1);
+-moz-box-shadow: 2px 2px 17px -5px rgba(66, 68, 90, 1);
+box-shadow: 2px 2px 17px -5px rgba(66, 68, 90, 1);
+}
+.v1
+{
+    border-left: 2px solid green;
+    height: 70px;
+    margin-left: 13px;
+}
